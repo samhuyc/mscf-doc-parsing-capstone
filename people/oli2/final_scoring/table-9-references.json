@@ -1,0 +1,3791 @@
+[
+  {
+    "document_id": "final001",
+    "source_sha256": "6a72467f358b54148dff4b8381f4197be2057dd3ff753e88f221ba1386346594",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Schroders",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Schroders"
+          }
+        ],
+        "reason": "p1可见Schroders封面品牌；两个原生文本引擎都漏掉图像文字，不应扩展为Schroders plc。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "Schroders",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final001-p001.png",
+            "image_sha256": "09dbbd5a925394d20b748e92153fd35c7b685161cfab48784d4dad75efd1c5a6",
+            "relative_box": [
+              0.65,
+              0.86,
+              0.97,
+              0.99
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "annual_financial_statements",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Annual Report and Accounts 2025"
+          }
+        ],
+        "reason": "p1可见Annual Report and Accounts 2025，完整文档为年度报告及账目。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "Annual Report and Accounts 2025",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final001-p001.png",
+            "image_sha256": "09dbbd5a925394d20b748e92153fd35c7b685161cfab48784d4dad75efd1c5a6",
+            "relative_box": [
+              0.03,
+              0.89,
+              0.53,
+              0.98
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2025,
+          "kind": "year",
+          "number": null
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 100,
+            "quote": "for the year ended 31 December 2025"
+          }
+        ],
+        "reason": "p100明确for the year ended 31 December 2025。A曾误指p99；裁决已改为p100，但附带p1图像标题匹配失败仍使整项被拒。保留p100独立充分证据。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 100,
+              "quote": "for the year ended 31 December 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/99/text",
+                "page": 100,
+                "start": 212,
+                "end": 247,
+                "quote": "for the year ended 31 December 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/99/text",
+                "page": 100,
+                "start": 30,
+                "end": 65,
+                "quote": "for the year ended 31 December 2025"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2025-12-31",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 100,
+            "quote": "for the year ended 31 December 2025"
+          }
+        ],
+        "reason": "p100当前合并损益表直接给出2025-12-31，不使用比较年度。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 100,
+              "quote": "for the year ended 31 December 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/99/text",
+                "page": 100,
+                "start": 212,
+                "end": 247,
+                "quote": "for the year ended 31 December 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/99/text",
+                "page": 100,
+                "start": 30,
+                "end": 65,
+                "quote": "for the year ended 31 December 2025"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "全文双引擎日期/发布词检索、封面及低文本页复核未发现合资格发布日期。p36/62/91/96/102/154的11 February 2026是批准/签署；p95的15 January 2026是另一份交易更新；p185的30 July 2026为未来半年结果公告。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final002",
+    "source_sha256": "32f9ff276df00fa20fc44d8337c046624b68b3c4ceb406be93e95c1eb167dc3a",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Airbus SE",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Airbus SE"
+          },
+          {
+            "page": 1,
+            "quote": "Financial Statements I 2025 I This document is a PDF version of the 2025 annual financial statements of Airbus SE including the independent auditor's report"
+          }
+        ],
+        "reason": "p1明确annual financial statements of Airbus SE，是文件发行主体，不是审计师。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Airbus SE"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 134,
+                "end": 143,
+                "quote": "Airbus SE"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 158,
+                "end": 168,
+                "quote": "Airbus  SE"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Financial Statements I 2025 I This document is a PDF version of the 2025 annual financial statements of Airbus SE including the independent auditor's report"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 186,
+                "quote": "Financial Statements\n                         I 2025 I\n\n\n\n\n\nThis document is a PDF version of the 2025 annual financial statements of Airbus SE including the independent auditor's report"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2,
+                "end": 216,
+                "quote": "Financial  Statements  I  2025  I     \n                              This  document  is  a  PDF  version  of  the  2025  annual  financial  statements  of  Airbus  SE  including  the  independent  auditor's  report"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "annual_financial_statements",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "2025 annual financial statements of Airbus SE including the independent auditor's report"
+          },
+          {
+            "page": 2,
+            "quote": "Financial Statements Contents 1. Airbus SE IFRS Consolidated Financial Statements"
+          }
+        ],
+        "reason": "p1明确年度财务报表，p2目录含合并报表及审计报告。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "2025 annual financial statements of Airbus SE including the independent auditor's report"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 98,
+                "end": 186,
+                "quote": "2025 annual financial statements of Airbus SE including the independent auditor's report"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 117,
+                "end": 216,
+                "quote": "2025  annual  financial  statements  of  Airbus  SE  including  the  independent  auditor's  report"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Financial Statements Contents 1. Airbus SE IFRS Consolidated Financial Statements"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 0,
+                "end": 83,
+                "quote": "Financial Statements\n\nContents\n\n1. Airbus SE IFRS Consolidated Financial Statements"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 2,
+                "end": 94,
+                "quote": "Financial  Statements  \nContents  \n1.  Airbus  SE  IFRS  Consolidated  Financial  Statements"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2025,
+          "kind": "year",
+          "number": null
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "the 2025 annual financial statements of Airbus SE"
+          },
+          {
+            "page": 4,
+            "quote": "for the years ended 31 December 2025 and 2024"
+          }
+        ],
+        "reason": "p1明确2025 annual financial statements；p4当前2025与比较2024分列。校验器未覆盖年份在annual前、years ended复数写法，并非实际年度歧义。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "the 2025 annual financial statements of Airbus SE"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 94,
+                "end": 143,
+                "quote": "the 2025 annual financial statements of Airbus SE"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 112,
+                "end": 168,
+                "quote": "the  2025  annual  financial  statements  of  Airbus  SE"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 4,
+              "quote": "for the years ended 31 December 2025 and 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 108,
+                "end": 153,
+                "quote": "for the years ended 31 December 2025 and 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 124,
+                "end": 185,
+                "quote": "for\n \nthe\n \nyears\n \nended\n \n31\n \nDecember\n \n2025\n \nand\n \n2024"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2025-12-31",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 22,
+            "quote": "Business segment information for the year ended 31 December 2025 is as follows:"
+          }
+        ],
+        "reason": "p22当前年度业务分部表明确year ended 31 December 2025。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 22,
+              "quote": "Business segment information for the year ended 31 December 2025 is as follows:"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/21/text",
+                "page": 22,
+                "start": 0,
+                "end": 79,
+                "quote": "Business segment information for the year ended 31 December 2025 is as follows:"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/21/text",
+                "page": 22,
+                "start": 2,
+                "end": 93,
+                "quote": "Business  segment  information  for  the  year  ended  31  December  2025  is  as  follows:"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "全文双引擎检索未发现发布日。p11/83的18 February 2026为董事会授权发行，p121同日为审计签署；合同明确这两类都不能代替发布日。封面说publicly available但无日期。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final003",
+    "source_sha256": "36a32afc7d92c4d0ac0172aa0b8e8f3801585f6d85d1dc5a5dd98f4a0b127210",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Bryt Energy Limited",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Bryt Energy Limited Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+          },
+          {
+            "page": 1,
+            "quote": "The CSS has been derived from, and reconciled to, the Annual Report and Financial Statements for Bryt Energy Limited (“the Company”) for the year ending 31 December 2024"
+          },
+          {
+            "page": 3,
+            "quote": "Licensee/(Licensee group) Names         Bryt Energy Limited"
+          }
+        ],
+        "reason": "p1标题下明确Bryt Energy Limited；不是页脚母公司Statkraft。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Bryt Energy Limited Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 48,
+                "end": 146,
+                "quote": "Bryt Energy Limited\nConsolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 193,
+                "end": 292,
+                "quote": "Bryt Energy Limited \nConsolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "The CSS has been derived from, and reconciled to, the Annual Report and Financial Statements for Bryt Energy Limited (“the Company”) for the year ending 31 December 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 628,
+                "end": 797,
+                "quote": "The CSS has been derived from, and reconciled to, the Annual Report and Financial Statements for Bryt Energy Limited\n(“the Company”) for the year ending 31 December 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 781,
+                "end": 951,
+                "quote": "The CSS has been derived from, and reconciled to, the Annual Report and Financial Statements for Bryt Energy Limited \n(“the Company”) for the year ending 31 December 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "Licensee/(Licensee group) Names         Bryt Energy Limited"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 114,
+                "end": 173,
+                "quote": "Licensee/(Licensee group) Names         Bryt Energy Limited"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 49,
+                "end": 100,
+                "quote": "Licensee/(Licensee group) Names Bryt Energy Limited"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "consolidated_segmental_statement",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "BRYT ENERGY’S CONSOLIDATED SEGMENTAL STATEMENT"
+          },
+          {
+            "page": 3,
+            "quote": "CONSOLIDATED SEGMENTAL STATEMENT"
+          }
+        ],
+        "reason": "p1明确Consolidated Segmental Statement，独立分部声明。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "BRYT ENERGY’S CONSOLIDATED SEGMENTAL STATEMENT"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 46,
+                "quote": "BRYT ENERGY’S CONSOLIDATED SEGMENTAL STATEMENT"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 145,
+                "end": 191,
+                "quote": "BRYT ENERGY’S CONSOLIDATED SEGMENTAL STATEMENT"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "CONSOLIDATED SEGMENTAL STATEMENT"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 5,
+                "end": 37,
+                "quote": "CONSOLIDATED SEGMENTAL STATEMENT"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 0,
+                "end": 32,
+                "quote": "CONSOLIDATED SEGMENTAL STATEMENT"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2024,
+          "kind": "year",
+          "number": null
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+          },
+          {
+            "page": 3,
+            "quote": "CSS Submission Year"
+          },
+          {
+            "page": 3,
+            "quote": "2024 - 2025"
+          }
+        ],
+        "reason": "p1明确year ended 31st December 2024；p3的2024-2025属于CSS Submission Year，紧邻独立Financial Year end 31/12/2024。校验器把提交年度误当财政年度冲突。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 68,
+                "end": 146,
+                "quote": "Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 214,
+                "end": 292,
+                "quote": "Consolidated Segmental Statement (“CSS”) for the year ended 31st December 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "CSS Submission Year"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 307,
+                "end": 326,
+                "quote": "CSS Submission Year"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 151,
+                "end": 170,
+                "quote": "CSS Submission Year"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "2024 - 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 344,
+                "end": 355,
+                "quote": "2024 - 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 171,
+                "end": 182,
+                "quote": "2024 - 2025"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2024-12-31",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for the year ended 31st December 2024"
+          },
+          {
+            "page": 3,
+            "quote": "Financial Year end                      31/12/2024"
+          }
+        ],
+        "reason": "p1、p3分别以英文及31/12/2024给出财年末。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "for the year ended 31st December 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 109,
+                "end": 146,
+                "quote": "for the year ended 31st December 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 255,
+                "end": 292,
+                "quote": "for the year ended 31st December 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "Financial Year end                      31/12/2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 245,
+                "end": 296,
+                "quote": "Financial Year end                       31/12/2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 121,
+                "end": 150,
+                "quote": "Financial Year end 31/12/2024"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "3页双引擎全文及封面核验，只有报告期末及提交年度，无完整发布日；关于statutory accounts signed/filed的叙述没有本文件发布日期。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final004",
+    "source_sha256": "bccbf5dfdf90d83dc94f0cea7922ea6e97d2641052b86c571cafcb7857ac84c6",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Axpo UK Limited",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Axpo UK Limited Consolidated Segmental Statement for the year ended 30 September 2024"
+          },
+          {
+            "page": 2,
+            "quote": "Axpo UK Limited is a wholly owned subsidiary of Axpo International SA."
+          }
+        ],
+        "reason": "p1明确Axpo UK Limited，p2发行主体与母公司Axpo International SA有明确区别。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Axpo UK Limited Consolidated Segmental Statement for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 8,
+                "end": 94,
+                "quote": "Axpo UK Limited\n Consolidated Segmental Statement\nfor the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 19,
+                "end": 107,
+                "quote": "Axpo UK Limited  \nConsolidated Segmental Statement \nfor the year ended 30 September 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Axpo UK Limited is a wholly owned subsidiary of Axpo International SA."
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 619,
+                "end": 689,
+                "quote": "Axpo UK Limited is a wholly owned subsidiary of Axpo International SA."
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 646,
+                "end": 716,
+                "quote": "Axpo UK Limited is a wholly owned subsidiary of Axpo International SA."
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "consolidated_segmental_statement",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Axpo UK Limited Consolidated Segmental Statement for the year ended 30 September 2024"
+          },
+          {
+            "page": 2,
+            "quote": "The Consolidated Segmental Statement Report is prepared in accordance with the “Guidelines published for preparing Consolidated Segmental Statements”"
+          }
+        ],
+        "reason": "p1明确独立Consolidated Segmental Statement。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Axpo UK Limited Consolidated Segmental Statement for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 8,
+                "end": 94,
+                "quote": "Axpo UK Limited\n Consolidated Segmental Statement\nfor the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 19,
+                "end": 107,
+                "quote": "Axpo UK Limited  \nConsolidated Segmental Statement \nfor the year ended 30 September 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "The Consolidated Segmental Statement Report is prepared in accordance with the “Guidelines published for preparing Consolidated Segmental Statements”"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": false
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 104,
+                "end": 253,
+                "quote": "The Consolidated Segmental Statement Report is prepared in accordance with the “Guidelines published for preparing Consolidated\nSegmental Statements”"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2024,
+          "kind": "year",
+          "number": null
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for the year ended 30 September 2024"
+          },
+          {
+            "page": 2,
+            "quote": "for the year ended 30 September 2024"
+          }
+        ],
+        "reason": "p1/p2明确year ended 30 September 2024，未出现冲突财政年度标签。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 58,
+                "end": 94,
+                "quote": "for the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 71,
+                "end": 107,
+                "quote": "for the year ended 30 September 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 51,
+                "end": 87,
+                "quote": "for the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 52,
+                "end": 88,
+                "quote": "for the year ended 30 September 2024"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2024-09-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for the year ended 30 September 2024"
+          },
+          {
+            "page": 2,
+            "quote": "for the year ended 30 September 2024"
+          }
+        ],
+        "reason": "p1/p2明确当前年度结束日2024-09-30。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 58,
+                "end": 94,
+                "quote": "for the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 71,
+                "end": 107,
+                "quote": "for the year ended 30 September 2024"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "for the year ended 30 September 2024"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 51,
+                "end": 87,
+                "quote": "for the year ended 30 September 2024"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 52,
+                "end": 88,
+                "quote": "for the year ended 30 September 2024"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "7页双引擎全文检索及封面核验，仅发现期末日期；p2 published Financial Statements指基础财务报表，并未给本分部声明的发布日期。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final005",
+    "source_sha256": "342a6743c72c1cf62e73173f8c0a54a326363b937dfea3d9aa6fd5f42e6fccd4",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "GoDaddy",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "GoDaddy"
+          }
+        ],
+        "reason": "p1/p38可见GoDaddy品牌；copyright GoDaddy Inc.不是优先发行主体标签，不补Inc.。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "GoDaddy"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 228,
+                "end": 235,
+                "quote": "GoDaddy"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 7,
+                "end": 14,
+                "quote": "GoDaddy"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_presentation",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Q3 2025 Earnings Results"
+          },
+          {
+            "page": 2,
+            "quote": "This presentation contains forward-looking statements"
+          }
+        ],
+        "reason": "p1标题Earnings Results、p2自称presentation；未明确Earnings Presentation或earnings conference-call presentation，按v3保留results_presentation。抽样层名称不决定参考类别。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Q3 2025 Earnings Results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 48,
+                "end": 114,
+                "quote": "Q3 2025\n                    Earnings\n                      Results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 38,
+                "end": 63,
+                "quote": "Q3 2025 \nEarnings\nResults"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "This presentation contains forward-looking statements"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 62,
+                "end": 115,
+                "quote": "This presentation contains forward-looking statements"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 0,
+                "end": 53,
+                "quote": "This presentation contains forward-looking statements"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2025,
+          "kind": "quarter",
+          "number": 3
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Q3 2025 Earnings Results"
+          },
+          {
+            "page": 38,
+            "quote": "Q3 2025 Earnings Results"
+          }
+        ],
+        "reason": "p1/p38明确Q3 2025。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Q3 2025 Earnings Results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 48,
+                "end": 114,
+                "quote": "Q3 2025\n                    Earnings\n                      Results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 38,
+                "end": 63,
+                "quote": "Q3 2025 \nEarnings\nResults"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 38,
+              "quote": "Q3 2025 Earnings Results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/37/text",
+                "page": 38,
+                "start": 0,
+                "end": 24,
+                "quote": "Q3 2025\nEarnings Results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/37/text",
+                "page": 38,
+                "start": 0,
+                "end": 25,
+                "quote": "Q3 2025 \nEarnings Results"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2025-09-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 32,
+            "quote": "Three months ended September 30,"
+          },
+          {
+            "page": 32,
+            "quote": "2025"
+          },
+          {
+            "page": 35,
+            "quote": "September 30, 2025"
+          }
+        ],
+        "reason": "p32表头Three months ended September 30,跨行连接当前2025列，2024是比较列；p35明确September 30, 2025。PDF视觉结构证实，非按Q3推算日期。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 32,
+              "quote": "Three months ended September 30,"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/31/text",
+                "page": 32,
+                "start": 101,
+                "end": 133,
+                "quote": "Three months ended September 30,"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/31/text",
+                "page": 32,
+                "start": 567,
+                "end": 599,
+                "quote": "Three months ended September 30,"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 32,
+              "quote": "2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/31/text",
+                "page": 32,
+                "start": 230,
+                "end": 234,
+                "quote": "2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/31/text",
+                "page": 32,
+                "start": 600,
+                "end": 604,
+                "quote": "2025"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 35,
+              "quote": "September 30, 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/34/text",
+                "page": 35,
+                "start": 109,
+                "end": 127,
+                "quote": "September 30, 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/34/text",
+                "page": 35,
+                "start": 75,
+                "end": 93,
+                "quote": "September 30, 2025"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": "2025-10-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "October 30, 2025"
+          },
+          {
+            "page": 38,
+            "quote": "October 30, 2025"
+          }
+        ],
+        "reason": "p1/p38明确October 30, 2025，为封面演示日期。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "October 30, 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 198,
+                "end": 214,
+                "quote": "October 30, 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 21,
+                "end": 37,
+                "quote": "October 30, 2025"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 38,
+              "quote": "October 30, 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/37/text",
+                "page": 38,
+                "start": 29,
+                "end": 45,
+                "quote": "October 30, 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/37/text",
+                "page": 38,
+                "start": 26,
+                "end": 42,
+                "quote": "October 30, 2025"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final006",
+    "source_sha256": "256f8f052fabdf37aa46e3cca2290f060da6a7f241ffef1b0a198d27e8267b79",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Rakuten Group, Inc.",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Rakuten Group, Inc."
+          }
+        ],
+        "reason": "p1明确Rakuten Group, Inc.，保留原标点及主体。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Rakuten Group, Inc."
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 89,
+                "end": 108,
+                "quote": "Rakuten Group, Inc."
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 86,
+                "end": 105,
+                "quote": "Rakuten Group, Inc."
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_presentation",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "FY2025 Fourth Quarter and Full Year Consolidated Financial Results"
+          }
+        ],
+        "reason": "p1 Financial Results及整份结果演示形式成立，没有专门earnings presentation自我标识，按v3为results_presentation。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "FY2025 Fourth Quarter and Full Year Consolidated Financial Results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 66,
+                "quote": "FY2025 Fourth Quarter and Full Year\nConsolidated Financial Results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 67,
+                "quote": "FY2025 Fourth Quarter and Full Year \nConsolidated Financial Results"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": null,
+        "status": "ambiguous",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "FY2025 Fourth Quarter and Full Year Consolidated Financial Results"
+          }
+        ],
+        "reason": "p1同时明确FY2025 Fourth Quarter和Full Year；单一year/half/quarter对象不能同时表示两者。保留ambiguous，不强选全年。",
+        "eligible": false,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "FY2025 Fourth Quarter and Full Year Consolidated Financial Results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 66,
+                "quote": "FY2025 Fourth Quarter and Full Year\nConsolidated Financial Results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 67,
+                "quote": "FY2025 Fourth Quarter and Full Year \nConsolidated Financial Results"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "全文双引擎检索未发现当前期末完整年月日，只有FY2025/Q4及月份图表；p53为调查期、p70为AI使用行为观察期，均非财务期末。封面及低文本页没有补充期末日期。不能从FY/Q4推算12月31日。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": "2026-02-12",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "February 12, 2026"
+          }
+        ],
+        "reason": "p1明确February 12, 2026，为封面结果演示日期。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "February 12, 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 70,
+                "end": 87,
+                "quote": "February 12, 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 68,
+                "end": 85,
+                "quote": "February 12, 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final007",
+    "source_sha256": "f2abecf40ecb624e002a81fbe8c07202a76e594c7ebfb6b9810d7e15d8979f2d",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Rathbones Group Plc",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Rathbones Group Plc Invest well. Live well."
+          }
+        ],
+        "reason": "p1明确Rathbones Group Plc。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Rathbones Group Plc Invest well. Live well."
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": false
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 43,
+                "quote": "Rathbones Group Plc\nInvest well. Live well."
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_presentation",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "2026 Interim Results July 2026"
+          },
+          {
+            "page": 2,
+            "quote": "2026 Interim Results Financial update"
+          }
+        ],
+        "reason": "p1 Interim Results，整份是财务结果演示，而不是独立财务报表。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "2026 Interim Results July 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 46,
+                "end": 76,
+                "quote": "2026 Interim Results\nJuly 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 20,
+                "end": 50,
+                "quote": "2026 Interim Results\nJuly 2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "2026 Interim Results Financial update"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 0,
+                "end": 39,
+                "quote": "2026 Interim Results\n\n\nFinancial update"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 0,
+                "end": 37,
+                "quote": "2026 Interim Results\nFinancial update"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2026,
+          "kind": "half",
+          "number": 1
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 5,
+            "quote": "H1 2026 is first period to see full benefit of £76 million of synergy delivery"
+          },
+          {
+            "page": 8,
+            "quote": "Operating income – six months ended 30 June 2026"
+          }
+        ],
+        "reason": "p5明确H1 2026，p8当前six months ended 30 June 2026相互印证，半年度序号不是由6月推算。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 5,
+              "quote": "H1 2026 is first period to see full benefit of £76 million of synergy delivery"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/4/text",
+                "page": 5,
+                "start": 381,
+                "end": 548,
+                "quote": "H1 2026 is first period to see full benefit of £76 million of\n                                                                                         synergy delivery"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/4/text",
+                "page": 5,
+                "start": 89,
+                "end": 168,
+                "quote": "H1 2026 is first period to see full benefit of £76 million of \nsynergy delivery"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 8,
+              "quote": "Operating income – six months ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/7/text",
+                "page": 8,
+                "start": 244,
+                "end": 292,
+                "quote": "Operating income – six months ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/7/text",
+                "page": 8,
+                "start": 0,
+                "end": 48,
+                "quote": "Operating income – six months ended 30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2026-06-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 7,
+            "quote": "FUMA flows by segment – six months ended 30 June 2026"
+          }
+        ],
+        "reason": "p7 FUMA flows当前六个月期末明确30 June 2026。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 7,
+              "quote": "FUMA flows by segment – six months ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/6/text",
+                "page": 7,
+                "start": 272,
+                "end": 325,
+                "quote": "FUMA flows by segment – six months ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/6/text",
+                "page": 7,
+                "start": 0,
+                "end": 53,
+                "quote": "FUMA flows by segment – six months ended 30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "July 2026"
+          }
+        ],
+        "reason": "封面只有July 2026，无日；p11 13 July是回购完成，p14 16 June是客户限制公告而非本演示发布。双引擎全文及低文本页未找到完整发布/演示日期；保留not_found，不能补7月1日。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "July 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 67,
+                "end": 76,
+                "quote": "July 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 41,
+                "end": 50,
+                "quote": "July 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final008",
+    "source_sha256": "38ce5f0942c8176eae66a54b5e75c008c719566390f58593a3fc685c6cb04e2b",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "SBAB Bank AB (publ)",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "SBAB Bank AB (publ)"
+          }
+        ],
+        "reason": "p1视觉显示SBAB Bank AB (publ)；文本层括号内部多空格，使原严格匹配失败。公司身份没有歧义。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "SBAB Bank AB (publ)",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final008-p001.png",
+            "image_sha256": "73d89793e2ff2f110894f09a3171d84ede5eaa0f5d60a25ece9c4bdb2870b02f",
+            "relative_box": [
+              0.02,
+              0.84,
+              0.38,
+              0.99
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_presentation",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Q3 2026 Results Presentation"
+          }
+        ],
+        "reason": "p1明确Results Presentation。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Q3 2026 Results Presentation"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": false
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 29,
+                "quote": "Q3 2026\nResults  Presentation"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2026,
+          "kind": "quarter",
+          "number": 3
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Q3 2026"
+          }
+        ],
+        "reason": "p1明确Q3 2026。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Q3 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 7,
+                "quote": "Q3 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 7,
+                "quote": "Q3 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2026-09-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 13,
+            "quote": "CET1 30 Sep 2026"
+          },
+          {
+            "page": 13,
+            "quote": "Q3 2026"
+          },
+          {
+            "page": 13,
+            "quote": "CET1 capital ratio (%)"
+          },
+          {
+            "page": 13,
+            "quote": "14.0%"
+          }
+        ],
+        "reason": "p13 CET1快照明确30 Sep 2026和14.0%，同页Q3 2026列CET1也为14.0%；结合当前Q3标题确认为当前期末。不是将任意as-at日期当期末，也不是从季度推算。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 13,
+              "quote": "CET1 30 Sep 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": false,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 94,
+                "end": 110,
+                "quote": "CET1\n30 Sep 2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 13,
+              "quote": "Q3 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": false,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 466,
+                "end": 473,
+                "quote": "Q3\n2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 13,
+              "quote": "CET1 capital ratio (%)"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 2413,
+                "end": 2436,
+                "quote": "CET1 capital  ratio (%)"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 1094,
+                "end": 1122,
+                "quote": "CET1 \n capital  \nratio  \n(%)"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 13,
+              "quote": "14.0%"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 266,
+                "end": 271,
+                "quote": "14.0%"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/12/text",
+                "page": 13,
+                "start": 112,
+                "end": 117,
+                "quote": "14.0%"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [],
+        "reason": "全文双引擎检索及封面无发布日；p7/p11 19 Oct 2026为市场比较数据日期，不是本演示发布日。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final009",
+    "source_sha256": "b3f7608ac5384a8d262d730abf4de6c61792b6cbd794e51d100d07d3cf80baa5",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "SGS",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "SGS"
+          }
+        ],
+        "reason": "p1可见SGS品牌logo，文本层未保留；不从其他法人名称扩展为SGS SA。",
+        "eligible": true,
+        "evidence_checks": [],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "SGS",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final009-p001.png",
+            "image_sha256": "bdb07b34038cbe7854313eb708f076df63e49f9d11ad25c68206a2f3d50b3b95",
+            "relative_box": [
+              0.65,
+              0.83,
+              0.97,
+              0.98
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_press_release",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "2025 full year results\n\nRecord financial performance\n\nAd hoc announcement pursuant to article 53 LR"
+          },
+          {
+            "page": 2,
+            "quote": "Géraldine Picaud, Chief Executive Officer, commented:"
+          }
+        ],
+        "reason": "p2 Ad hoc announcement pursuant to article 53 LR、管理层评论及财务结果，属于结果新闻公告。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "2025 full year results\n\nRecord financial performance\n\nAd hoc announcement pursuant to article 53 LR"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 0,
+                "end": 99,
+                "quote": "2025 full year results\nRecord financial performance\n\n\nAd hoc announcement pursuant to article 53 LR"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 8,
+                "end": 114,
+                "quote": "2025 full year results \n  \nRecord financial performance \n \n \nAd hoc announcement pursuant to article 53 LR"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Géraldine Picaud, Chief Executive Officer, commented:"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 496,
+                "end": 549,
+                "quote": "Géraldine Picaud, Chief Executive Officer, commented:"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 518,
+                "end": 571,
+                "quote": "Géraldine Picaud, Chief Executive Officer, commented:"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2025,
+          "kind": "year",
+          "number": null
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "2025 full year results"
+          }
+        ],
+        "reason": "p1/p2明确2025 full year results；只是原正则未覆盖该自然写法。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "2025 full year results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 22,
+                "quote": "2025 full year results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 28,
+                "end": 50,
+                "quote": "2025 full year results"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2025-12-31",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "2025 full year results"
+          },
+          {
+            "page": 2,
+            "quote": "Net debt after leases"
+          },
+          {
+            "page": 2,
+            "quote": "2 566"
+          },
+          {
+            "page": 3,
+            "quote": "Net debt after leases"
+          },
+          {
+            "page": 3,
+            "quote": "as of 31 December 2025"
+          },
+          {
+            "page": 3,
+            "quote": "2 566"
+          }
+        ],
+        "reason": "统一复核原合格项发现漏证：p2当前2025列Net debt after leases为2 566；p3同一财务回顾明确该2 566为as of 31 December 2025，比较项为December 2024。与2025 full year标题组成当前年末证据，修正原not_found为2025-12-31。采用与SBAB相同的当前财务快照交叉印证标准。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "2025 full year results"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 22,
+                "quote": "2025 full year results"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 28,
+                "end": 50,
+                "quote": "2025 full year results"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Net debt after leases"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 2171,
+                "end": 2192,
+                "quote": "Net debt after leases"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 1790,
+                "end": 1811,
+                "quote": "Net debt after leases"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "2 566"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 2234,
+                "end": 2239,
+                "quote": "2 566"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 1819,
+                "end": 1824,
+                "quote": "2 566"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "Net debt after leases"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1105,
+                "end": 1126,
+                "quote": "Net debt after leases"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1003,
+                "end": 1024,
+                "quote": "Net debt after leases"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "as of 31 December 2025"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1127,
+                "end": 1149,
+                "quote": "as of 31 December 2025"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1025,
+                "end": 1047,
+                "quote": "as of 31 December 2025"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "2 566"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1166,
+                "end": 1171,
+                "quote": "2 566"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1064,
+                "end": 1069,
+                "quote": "2 566"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": "2026-02-11",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "Ad hoc announcement pursuant to article 53 LR"
+          },
+          {
+            "page": 2,
+            "quote": "Baar, 11 February 2026"
+          }
+        ],
+        "reason": "p2公告标识紧接Baar, 11 February 2026 dateline，明确本次公告日期；并非董事会/签名。原校验器只识别狭窄发布句式，误拒正文dateline。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Ad hoc announcement pursuant to article 53 LR"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 54,
+                "end": 99,
+                "quote": "Ad hoc announcement pursuant to article 53 LR"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 69,
+                "end": 114,
+                "quote": "Ad hoc announcement pursuant to article 53 LR"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Baar, 11 February 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 100,
+                "end": 122,
+                "quote": "Baar, 11 February 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 117,
+                "end": 139,
+                "quote": "Baar, 11 February 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final010",
+    "source_sha256": "624fd027e641281a95b2339b0ce6c1d374bf1c73d9ecb6edc76a76aca5bdc12a",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Gestamp",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026, making further progress towards meeting its annual guidance"
+          },
+          {
+            "page": 1,
+            "quote": "Gestamp, the multinational specialized in the design, development and manufacture of highly engineered metal components for the automotive industry, reported revenues of €8.4bn for the first nine months of 2026."
+          }
+        ],
+        "reason": "p1标题和导语明确Gestamp，自我标识不需补法定后缀。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026, making further progress towards meeting its annual guidance"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2,
+                "end": 140,
+                "quote": "Gestamp reports revenues of €8.4bn in the first\n   nine months of 2026, making further progress\n       towards meeting its annual guidance"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 9,
+                "end": 139,
+                "quote": "Gestamp reports revenues of €8.4bn in the first \nnine months of 2026, making further progress \ntowards meeting its annual guidance"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Gestamp, the multinational specialized in the design, development and manufacture of highly engineered metal components for the automotive industry, reported revenues of €8.4bn for the first nine months of 2026."
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": false
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 975,
+                "end": 1187,
+                "quote": "Gestamp, the multinational specialized  in the design, development and\nmanufacture of highly engineered metal components for the automotive industry, reported revenues of €8.4bn\nfor the first nine months of 2026."
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "results_press_release",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "PRESS RELEASE"
+          },
+          {
+            "page": 1,
+            "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026"
+          }
+        ],
+        "reason": "p1图像横幅明确PRESS RELEASE，正文为九个月结果公告；原文本层未提取横幅。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2,
+                "end": 72,
+                "quote": "Gestamp reports revenues of €8.4bn in the first\n   nine months of 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 9,
+                "end": 77,
+                "quote": "Gestamp reports revenues of €8.4bn in the first \nnine months of 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "PRESS RELEASE",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final010-p001.png",
+            "image_sha256": "2ac5fe22b139a77c5e634877b606f6ca463b14dff7ec05ffb273b98fc8c03a90",
+            "relative_box": [
+              0.02,
+              0,
+              0.47,
+              0.12
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": null,
+        "status": "ambiguous",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026"
+          },
+          {
+            "page": 1,
+            "quote": "and rose to 10.5% between July and September alone"
+          }
+        ],
+        "reason": "p1主要报告累计first nine months of 2026；July–September仅为一项比较指标期间。九个月不等于单季Q3，既有枚举无法表示，保留ambiguous。",
+        "eligible": false,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Gestamp reports revenues of €8.4bn in the first nine months of 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2,
+                "end": 72,
+                "quote": "Gestamp reports revenues of €8.4bn in the first\n   nine months of 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 9,
+                "end": 77,
+                "quote": "Gestamp reports revenues of €8.4bn in the first \nnine months of 2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "and rose to 10.5% between July and September alone"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2365,
+                "end": 2415,
+                "quote": "and rose to 10.5% between July and September alone"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 2324,
+                "end": 2374,
+                "quote": "and rose to 10.5% between July and September alone"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2026-09-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "the first nine months of 2026"
+          },
+          {
+            "page": 3,
+            "quote": "the Management Report for the nine months period ended 30 September 2026"
+          }
+        ],
+        "reason": "p3直接给出对应当前九个月Management Report的nine months period ended 30 September 2026，和p1当前九个月结果一致；不是p3另提的2025年报或未来日期。期末可独立于period对象歧义成立。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "the first nine months of 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 40,
+                "end": 72,
+                "quote": "the first\n   nine months of 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 47,
+                "end": 77,
+                "quote": "the first \nnine months of 2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 3,
+              "quote": "the Management Report for the nine months period ended 30 September 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 993,
+                "end": 1066,
+                "quote": "the Management\n\nReport for the nine months period ended 30 September 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/2/text",
+                "page": 3,
+                "start": 1007,
+                "end": 1080,
+                "quote": "the Management \nReport for the nine months period ended 30 September 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": "2026-11-04",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "PRESS RELEASE"
+          },
+          {
+            "page": 1,
+            "quote": "Madrid, 4 November 2026.-"
+          }
+        ],
+        "reason": "p1开头Madrid, 4 November 2026.-为本新闻稿dateline；PRESS RELEASE图像横幅也可见。附带横幅无法文本匹配不应推翻有效dateline。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Madrid, 4 November 2026.-"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 949,
+                "end": 974,
+                "quote": "Madrid, 4 November 2026.-"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 891,
+                "end": 916,
+                "quote": "Madrid, 4 November 2026.-"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [
+          {
+            "page": 1,
+            "quote": "PRESS RELEASE",
+            "verification": "source_pdf_visual_review_by_assistant",
+            "image": "page-images/final010-p001.png",
+            "image_sha256": "2ac5fe22b139a77c5e634877b606f6ca463b14dff7ec05ffb273b98fc8c03a90",
+            "relative_box": [
+              0.02,
+              0,
+              0.47,
+              0.12
+            ],
+            "native_offsets_available": false
+          }
+        ],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final011",
+    "source_sha256": "554c329e94ed219158cc1715903643fed81e08f1bac319a77d45dfe730d01d39",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "Toku Ltd.",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Toku Ltd. (Company Registration Number: 201734881W)"
+          },
+          {
+            "page": 2,
+            "quote": "Toku Ltd. (“Toku” or the “Company”, and together with its subsidiaries, the “Group”), a Singapore-incorporated AI-powered customer experience (CX) platform listed on the Catalist of the SGX-ST"
+          }
+        ],
+        "reason": "p1明确Toku Ltd.及注册编号，p2同主体。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Toku Ltd. (Company Registration Number: 201734881W)"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 20,
+                "end": 87,
+                "quote": "Toku Ltd.\n                (Company Registration Number: 201734881W)"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 0,
+                "end": 51,
+                "quote": "Toku Ltd.\n(Company Registration Number: 201734881W)"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Toku Ltd. (“Toku” or the “Company”, and together with its subsidiaries, the “Group”), a Singapore-incorporated AI-powered customer experience (CX) platform listed on the Catalist of the SGX-ST"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 45,
+                "end": 237,
+                "quote": "Toku Ltd. (“Toku” or the “Company”, and together with its subsidiaries, the “Group”), a Singapore-incorporated\nAI-powered customer experience (CX) platform listed on the Catalist of the SGX-ST"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 141,
+                "end": 334,
+                "quote": "Toku Ltd. (“Toku” or the “Company”, and together with its subsidiaries, the “Group”), a Singapore-incorporated \nAI-powered customer experience (CX) platform listed on the Catalist of the SGX-ST"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "unaudited_financial_statements",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Unaudited Condensed Consolidated Financial Statements for the six-month period ended 30 June 2026"
+          }
+        ],
+        "reason": "p1主标题明确Unaudited Condensed Consolidated Financial Statements，按v3独立未审计报表。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Unaudited Condensed Consolidated Financial Statements for the six-month period ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 131,
+                "end": 234,
+                "quote": "Unaudited Condensed Consolidated Financial Statements\n      for the six-month period ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 70,
+                "end": 168,
+                "quote": "Unaudited Condensed Consolidated Financial Statements \nfor the six-month period ended 30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2026,
+          "kind": "half",
+          "number": 1
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "its unaudited financial results for the six months ended 30 June 2026 (“1H2026”)."
+          }
+        ],
+        "reason": "p2当前六个月明确命名1H2026，等价第一半年；原模式漏掉1H2026，无需按结束月份猜H1。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "its unaudited financial results for the six months ended 30 June 2026 (“1H2026”)."
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 262,
+                "end": 343,
+                "quote": "its unaudited financial results for the six months ended 30 June 2026 (“1H2026”)."
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 360,
+                "end": 441,
+                "quote": "its unaudited financial results for the six months ended 30 June 2026 (“1H2026”)."
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2026-06-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "for the six-month period ended 30 June 2026"
+          }
+        ],
+        "reason": "p1明确six-month period ended 30 June 2026，原正则漏掉singular month/period，非源证据不足。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "for the six-month period ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 191,
+                "end": 234,
+                "quote": "for the six-month period ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 125,
+                "end": 168,
+                "quote": "for the six-month period ended 30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [
+          {
+            "page": 36,
+            "quote": "BY ORDER OF THE BOARD"
+          },
+          {
+            "page": 36,
+            "quote": "27 July 2026"
+          }
+        ],
+        "reason": "p36的27 July 2026属于BY ORDER OF THE BOARD签署。全文双引擎检索未发现明确本文件发布日期；14 January为招股文件，22 June为另一份Use of Proceeds Update，1 July为产品发布，16 July为其他公司的收购公告，均排除。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 36,
+              "quote": "BY ORDER OF THE BOARD"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/35/text",
+                "page": 36,
+                "start": 73,
+                "end": 94,
+                "quote": "BY ORDER OF THE BOARD"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/35/text",
+                "page": 36,
+                "start": 184,
+                "end": 205,
+                "quote": "BY ORDER OF THE BOARD"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 36,
+              "quote": "27 July 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/35/text",
+                "page": 36,
+                "start": 172,
+                "end": 184,
+                "quote": "27 July 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/35/text",
+                "page": 36,
+                "start": 281,
+                "end": 293,
+                "quote": "27 July 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  },
+  {
+    "document_id": "final012",
+    "source_sha256": "693f7ebcf953334928b036ba34a74ebb3a811ec6a5f5cf58b381c2d6eacdd75d",
+    "reference_kind": "ai_generated_silver",
+    "human_verified": false,
+    "review_status": "posthoc_source_review_by_assistant",
+    "fields": {
+      "issuer": {
+        "value": "UniCredit Bank S.A.",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "UniCredit Bank S.A.\n\nUnaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n              30 June 2026"
+          }
+        ],
+        "reason": "p2明确UniCredit Bank S.A.为本报表主体，澄清p1品牌；不扩大为UniCredit集团。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "UniCredit Bank S.A.\n\nUnaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n              30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 9,
+                "end": 131,
+                "quote": "UniCredit Bank S.A.\n\nUnaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n           30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 28,
+                "end": 139,
+                "quote": "UniCredit Bank S.A. \nUnaudited Interim Condensed Consolidated \nand Separate Financial Statements  \n30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_type": {
+        "value": "unaudited_financial_statements",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Unaudited Interim Condensed Consolidated and\nSeparate Financial Statements\n30 June 2026\nprepared in accordance with IAS 34 \"Interim\nFinancial Reporting\""
+          },
+          {
+            "page": 2,
+            "quote": "Unaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n              30 June 2026\n\n         prepared in accordance with\n      IAS 34 \"Interim Financial Reporting\""
+          }
+        ],
+        "reason": "p1/p2明确Unaudited Interim Condensed Consolidated and Separate Financial Statements。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 1,
+              "quote": "Unaudited Interim Condensed Consolidated and\nSeparate Financial Statements\n30 June 2026\nprepared in accordance with IAS 34 \"Interim\nFinancial Reporting\""
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 23,
+                "end": 175,
+                "quote": "Unaudited Interim Condensed Consolidated and\nSeparate Financial Statements\n30 June 2026\nprepared in accordance with IAS 34 \"Interim\nFinancial Reporting\""
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/0/text",
+                "page": 1,
+                "start": 36,
+                "end": 190,
+                "quote": "Unaudited Interim Condensed Consolidated and \nSeparate Financial Statements\n30 June 2026\nprepared in accordance with IAS 34 \"Interim \nFinancial Reporting\""
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 2,
+              "quote": "Unaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n              30 June 2026\n\n         prepared in accordance with\n      IAS 34 \"Interim Financial Reporting\""
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 30,
+                "end": 220,
+                "quote": "Unaudited Interim Condensed Consolidated\n   and Separate Financial Statements\n           30 June 2026\n\n\n            prepared in accordance with\n\n         IAS 34 \"Interim Financial Reporting\""
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/1/text",
+                "page": 2,
+                "start": 49,
+                "end": 210,
+                "quote": "Unaudited Interim Condensed Consolidated \nand Separate Financial Statements  \n30 June 2026 \n \nprepared in accordance with  \nIAS 34  \"Interim Financial Reporting\""
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period": {
+        "value": {
+          "year": 2026,
+          "kind": "half",
+          "number": 1
+        },
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 4,
+            "quote": "Comprehensive Income for the six months period ended 30 June 2026"
+          },
+          {
+            "page": 45,
+            "quote": "during the first half of 2026"
+          }
+        ],
+        "reason": "p4为当前six months period ended 30 June 2026；p45当前会计估计说明明确during the first half of 2026并连接June 30, 2026。原正则漏掉first half of表达。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 4,
+              "quote": "Comprehensive Income for the six months period ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 67,
+                "end": 132,
+                "quote": "Comprehensive Income for the six months period ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 69,
+                "end": 134,
+                "quote": "Comprehensive Income for the six months period ended 30 June 2026"
+              }
+            ]
+          },
+          {
+            "proposed": {
+              "page": 45,
+              "quote": "during the first half of 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/44/text",
+                "page": 45,
+                "start": 1904,
+                "end": 1933,
+                "quote": "during the first half of 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/44/text",
+                "page": 45,
+                "start": 1983,
+                "end": 2012,
+                "quote": "during the first half of 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "reporting_period_end": {
+        "value": "2026-06-30",
+        "status": "resolved",
+        "evidence": [
+          {
+            "page": 4,
+            "quote": "for the six months period ended 30 June 2026"
+          }
+        ],
+        "reason": "p4当前报表标题明确six months period ended 30 June 2026；原正则不接受months与ended之间的period。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 4,
+              "quote": "for the six months period ended 30 June 2026"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 88,
+                "end": 132,
+                "quote": "for the six months period ended 30 June 2026"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/3/text",
+                "page": 4,
+                "start": 90,
+                "end": 134,
+                "quote": "for the six months period ended 30 June 2026"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      },
+      "document_date": {
+        "value": null,
+        "status": "not_found",
+        "evidence": [
+          {
+            "page": 80,
+            "quote": "The interim condensed consolidated and separate financial statements were approved by the Management Board on 17 August 2026 and were signed on its behalf by:"
+          }
+        ],
+        "reason": "p80 17 August 2026明确为Management Board批准并签署；其他签名页同日。p14发布的是另一份2025年合并计划。全文双引擎及封面/尾页未发现本报表发布日期，不能用批准日替代。",
+        "eligible": true,
+        "evidence_checks": [
+          {
+            "proposed": {
+              "page": 80,
+              "quote": "The interim condensed consolidated and separate financial statements were approved by the Management Board on 17 August 2026 and were signed on its behalf by:"
+            },
+            "valid": true,
+            "engine_checks": {
+              "source_text": true,
+              "source_text_pypdf": true
+            },
+            "matches": [
+              {
+                "artifact": "source_text",
+                "pointer": "/pages/79/text",
+                "page": 80,
+                "start": 322,
+                "end": 480,
+                "quote": "The interim condensed consolidated and separate financial statements were approved by the Management Board\non 17 August 2026 and were signed on its behalf by:"
+              },
+              {
+                "artifact": "source_text_pypdf",
+                "pointer": "/pages/79/text",
+                "page": 80,
+                "start": 403,
+                "end": 563,
+                "quote": "The interim condensed consolidated and separate financial statements were approved by the Management Board  \non 17 August 2026 and were signed on its behalf by:"
+              }
+            ]
+          }
+        ],
+        "visual_evidence": [],
+        "resolution": "posthoc_source_review_1.0.0"
+      }
+    }
+  }
+]
